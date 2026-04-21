@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صفحة تجريبية</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            color: #333;
+        }
+        .container {
+            background-color: #fff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            max-width: 500px;
+        }
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+        p {
+            font-size: 1.1em;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background-color: #3498db;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+        .btn:hover {
+            background-color: #2980b9;
+        }
+        .interactive-box {
+            margin-top: 20px;
+            padding: 20px;
+            background-color: #ecf0f1;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: transform 0.2s ease;
+        }
+        .interactive-box:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>أهلاً بك يا عبير! 👋</h1>
+        <p>هذه صفحة HTML تجريبية تم تصميمها خصيصاً لك. تحتوي على تصميم بسيط ومتجاوب مع الأجهزة المختلفة.</p>
+        
+        <a href="#" class="btn" onclick="alert('مرحباً بك! زر يعمل بنجاح 👍')">اضغط هنا للتجربة</a>
+        
+        <div class="interactive-box" onclick="this.style.backgroundColor = this.style.backgroundColor === 'rgb(46, 204, 113)' ? '#ecf0f1' : '#2ecc71'; this.style.color = this.style.backgroundColor === 'rgb(46, 204, 113)' ? 'white' : '#333';">
+            اضغط علي لتغيير لوني! 🎨
+        </div>
+    </div>
+</body>
+</html>
